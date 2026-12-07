@@ -38,13 +38,25 @@ Scope `@segeda` přitom nikde registrovaný není a ani být nemusí.
 
 ### Na co se dá odkázat
 
-| Zápis                                                                   | Význam                       |
-|-------------------------------------------------------------------------|------------------------------|
-| `github:segeda/segeda-package#3b57d178a11f7ceea09afdcf802cbcdea997a2bd` | konkrétní commit (neměnný)   |
-| `github:segeda/segeda-package#v1.0.1`                                   | tag                          |
-| `github:segeda/segeda-package#semver:^1.0.0`                            | nejvyšší tag v rozsahu       |
-| `github:segeda/segeda-package`                                          | výchozí větev (nedoporučeno) |
-| `git+ssh://git@gitlab.example.com/group/repo.git#<sha>`                 | jakýkoli jiný git hosting    |
+| Zápis                                                            | Význam                       |
+|------------------------------------------------------------------|------------------------------|
+| `segeda/segeda-package#3b57d178a11f7ceea09afdcf802cbcdea997a2bd` | konkrétní commit (neměnný)   |
+| `segeda/segeda-package#v1.0.1`                                   | tag                          |
+| `segeda/segeda-package#semver:^1.0.0`                            | nejvyšší tag v rozsahu       |
+| `segeda/segeda-package`                                          | výchozí větev (nedoporučeno) |
+| `git+ssh://git@github.com:segeda/segeda-package#...`             | jakýkoli git hosting         |
+| `github:segeda/segeda-package#...`                               | explicitně GitHub            |
+| `gist:segeda/8ae8ba977b374a59f7a4caeabe005035`                   | GitHub gist                  |
+| `bitbucket:<bitbucketname>/<bitbucketrepo>#...`                  | Bitbucket                    |
+| `gitlab:<gitlabname>/<gitlabrepo>#...`                           | GitLab                       |
+
+#### Edit
+
+Děkuji [Aleš Roubíček](https://indieweb.social/@alesroubicek/117746272856999077) za upozornění, že v zápisu `uživatel/repozitář` je implicitně GitHub.
+
+Viz dokumentace [npm install](https://docs.npmjs.com/cli/v11/commands/npm-install).
+
+> Note: if you do not include the @-symbol on your scope name, npm will interpret this as a GitHub repository instead, see below. Scopes names must also be followed by a slash.
 
 ### Lockfile drží přesný commit
 
