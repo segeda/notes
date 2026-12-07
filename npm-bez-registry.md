@@ -13,10 +13,6 @@ _npm_ ho umí nainstalovat přímo z _git_ repozitáře. Ukázka na dvou malých
 
 V aplikaci stačí:
 ```bash
-npm ci
-```
-nebo
-```bash
 npm install github:segeda/segeda-package#v1.0.1
 ```
 
@@ -44,15 +40,15 @@ Scope `@segeda` přitom nikde registrovaný není a ani být nemusí.
 | `segeda/segeda-package#v1.0.1`                                   | tag                          |
 | `segeda/segeda-package#semver:^1.0.0`                            | nejvyšší tag v rozsahu       |
 | `segeda/segeda-package`                                          | výchozí větev (nedoporučeno) |
-| `git+ssh://git@github.com:segeda/segeda-package#...`             | jakýkoli git hosting         |
-| `github:segeda/segeda-package#...`                               | explicitně GitHub            |
-| `gist:segeda/8ae8ba977b374a59f7a4caeabe005035`                   | GitHub gist                  |
-| `bitbucket:<bitbucketname>/<bitbucketrepo>#...`                  | Bitbucket                    |
-| `gitlab:<gitlabname>/<gitlabrepo>#...`                           | GitLab                       |
+| `github:segeda/segeda-package[#...]`                             | explicitně GitHub            |
+| `gist:segeda/8ae8ba977b374a59f7a4caeabe005035[#<SHA>]`           | GitHub gist                  |
+| `bitbucket:<bitbucketname>/<bitbucketrepo>[#...]`                | Bitbucket                    |
+| `gitlab:<gitlabname>/<gitlabrepo>[#...]`                         | GitLab                       |
+| `git+ssh://git@github.com:segeda/segeda-package[#...]`           | jakýkoli git hosting         |
 
-#### Edit
+#### Doplnění
 
-Děkuji [Aleš Roubíček](https://indieweb.social/@alesroubicek/117746272856999077) za upozornění, že v zápisu `uživatel/repozitář` je implicitně GitHub.
+Děkuji [Alešovi Roubíčkovi](https://indieweb.social/@alesroubicek/117746272856999077) za upozornění, že v zápisu `uživatel/repozitář` je implicitně GitHub.
 
 Viz dokumentace [npm install](https://docs.npmjs.com/cli/v11/commands/npm-install).
 
